@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DLS AI Classroom Machine</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0b0f1a;
+    color:#e8f1ff;
+    line-height:1.75;
+    overflow-x:hidden;
+    transition:filter 0.4s ease;
+}
+
+/* Eye Care Mode */
+body.eye-care{
+    filter:brightness(0.92) contrast(0.9) saturate(0.85);
+}
+
+/* Header with Video */
+header{
+    position:relative;
+    text-align:center;
+    padding:80px 20px;
+    overflow:hidden;
+}
+
+header video{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0.28;
+    filter:blur(2px);
+    z-index:-2;
+}
+
+header::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(5,10,20,0.65);
+    z-index:-1;
+}
+
+/* Logo */
+header img{
+    height:160px;
+    width:160px;
+    object-fit:contain;
+    border-radius:50%;
+    padding:16px;
+    background:rgba(0,0,0,0.65);
+    border:3px solid #00cfe8;
+    box-shadow:0 0 18px rgba(0,200,220,0.35);
+    margin-bottom:22px;
+}
+
+header h1{
+    font-size:36px;
+    margin:12px 0;
+}
+
+header p{
+    font-size:19px;
+    color:#cfe7ff;
+}
+
+/* Buttons */
+.btn{
+    display:inline-block;
+    margin:10px;
+    padding:14px 26px;
+    font-size:16px;
+    border-radius:30px;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.btn-video{
+    background:#00cfe8;
+    color:#00121a;
+}
+.btn-video:hover{ background:#00b5cc; }
+
+.btn-eye{
+    background:transparent;
+    color:#00cfe8;
+    border:2px solid #00cfe8;
+}
+.btn-eye:hover{ background:rgba(0,200,220,0.15); }
+
+/* Sections */
+section{
+    max-width:1100px;
+    margin:35px auto;
+    padding:34px;
+    background:rgba(15,25,50,0.6);
+    border-radius:14px;
+    box-shadow:0 0 22px rgba(0,0,0,0.4);
+}
+
+h2{
+    color:#00cfe8;
+    border-left:5px solid #00cfe8;
+    padding-left:12px;
+    margin-bottom:22px;
+}
+
+/* Feature Grid */
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+    gap:20px;
+}
+
+.feature{
+    background:rgba(0,0,0,0.45);
+    padding:20px;
+    border-radius:10px;
+    border:1px solid rgba(0,200,220,0.25);
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:32px 15px;
+    color:#aac6e6;
+    font-size:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <video autoplay muted loop playsinline>
+        <source src="studying.mp4" type="video/mp4">
+    </video>
+
+    <img src="logo.webp" alt="DLS AI Classroom Machine Logo">
+    <h1>DLS AI Classroom Machine</h1>
+    <p>Smart • Automatic • Multilingual Classroom Intelligence</p>
+    <p><strong>Pilot programs available for schools</strong></p>
+
+    <a href="https://www.youtube.com/watch?v=m53RDuch2Jg" target="_blank">
+        <button class="btn btn-video">▶ Watch Demo Video</button>
+    </a>
+    <button class="btn btn-eye" onclick="toggleEyeCare()">👁 Eye Care Mode</button>
+</header>
+
+<!-- ENGLISH SECTION -->
+<section>
+<h2>About Us – English</h2>
+
+<p>
+We are a passionate team of young innovators who believe that every child deserves a smart, 
+engaging, and joyful learning environment. Our journey began with a simple dream — 
+to make classrooms more interactive, more efficient, and more supportive for teachers and students. 
+What started as an experiment in a small lab has now grown into a mission to transform 
+education across schools in India.
+</p>
+
+<p>
+We believe that technology should not replace teachers. 
+Instead, it should stand beside them like a trusted assistant. 
+Classrooms should be lively, disciplined, engaging, and future-ready. 
+Every feature we design is guided by one simple question: 
+<strong>“Will this truly help the child and the teacher inside the classroom?”</strong>
+</p>
+
+<p>
+To convert our dream into reality, we created the AI Classroom Machine — 
+a powerful AI-based teaching assistant specially designed for schools. 
+The system combines artificial intelligence, automation, 
+smart hardware, educational software, and classroom analytics.
+</p>
+
+<p>
+The AI Classroom Machine assists teachers in daily classroom activities such as 
+reading lessons aloud, guiding exercises, giving dictation, 
+helping slow learners, generating announcements, 
+maintaining discipline, recording attendance, 
+and monitoring noise and movement.
+</p>
+
+<p>
+Our machine ensures that students are continuously engaged in productive academic activities. 
+Students remain focused on listening, writing notes, and following instructions 
+instead of wasting time in talking or unusual classroom behavior. 
+Teachers only need to observe and guide — 
+the system manages routine classroom tasks automatically.
+</p>
+
+<h3>Why School Authorities Prefer It</h3>
+<div class="features">
+<div class="feature">✔ Fully automatic operation based on timetable</div>
+<div class="feature">✔ Ensures student engagement & discipline</div>
+<div class="feature">✔ Reduces teacher workload</div>
+<div class="feature">✔ Multilingual support (36+ languages)</div>
+<div class="feature">✔ Automated attendance & announcements</div>
+<div class="feature">✔ Noise & activity monitoring</div>
+</div>
+</section>
+
+<!-- HINDI SECTION -->
+<section>
+<h2>हमारे बारे में – हिंदी</h2>
+
+<p>
+हम युवा नवप्रवर्तकों की एक उत्साही टीम हैं, जो मानती है कि हर बच्चे को 
+स्मार्ट, रोचक और अनुशासित शिक्षण वातावरण मिलना चाहिए। 
+हमारी यात्रा एक छोटे से प्रयोग से शुरू होकर 
+आज पूरे भारत के स्कूलों को बदलने के मिशन में बदल चुकी है।
+</p>
+
+<p>
+हम मानते हैं कि तकनीक शिक्षक का स्थान नहीं लेनी चाहिए, 
+बल्कि उनके साथ एक सच्चे सहायक की तरह कार्य करनी चाहिए। 
+AI Classroom Machine कक्षा में अनुशासन बनाए रखती है 
+और छात्रों को पढ़ाई में व्यस्त रखती है।
+</p>
+
+<p>
+यह प्रणाली छात्रों को नोट्स लिखने, सुनने, 
+और दिए गए निर्देशों का पालन करने में संलग्न रखती है। 
+इससे समय की बर्बादी रुकती है और पढ़ाई की गुणवत्ता बढ़ती है। 
+शिक्षक केवल यह सुनिश्चित करते हैं कि 
+सभी विद्यार्थी सही ढंग से पढ़ाई कर रहे हैं।
+</p>
+
+<h3>मुख्य विशेषताएँ</h3>
+<div class="features">
+<div class="feature">✔ पूर्णतः स्वचालित संचालन</div>
+<div class="feature">✔ बहुभाषी शिक्षण सुविधा</div>
+<div class="feature">✔ डिक्टेशन एवं डिजिटल ब्लैकबोर्ड</div>
+<div class="feature">✔ अनुशासन एवं शोर निगरानी</div>
+<div class="feature">✔ शिक्षक का कार्यभार कम</div>
+<div class="feature">✔ छात्रों की निरंतर सहभागिता</div>
+</div>
+</section>
+
+<section>
+<h2>Contact Information</h2>
+<p><strong>Head Office:</strong><br>
+Chanchal Park, Nangloi Najafgarh Road<br>
+West Delhi – 110043</p>
+<p><strong>Email:</strong> dlsaimachine@gmail.com</p>
+<p><strong>Phone:</strong> 7055522980</p>
+</section>
+
+<footer>
+© 2026 DLS AI Classroom Machine • Designed for Smart Schools
+</footer>
+
+<script>
+function toggleEyeCare(){
+    document.body.classList.toggle("eye-care");
+}
+</script>
+
+</body>
+</html>
